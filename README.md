@@ -16,6 +16,15 @@
     <a href="https://pub.dev/packages/geolocator"><img src="https://img.shields.io/badge/Geolocator-GPS_Location-34A853?style=for-the-badge&logo=googlemaps&logoColor=white" alt="GPS Location" /></a>
   </p>
 
+  <br/>
+
+  <img src="assets/images/photo_2026-11-27_17-41-29.jpg" alt="MedSetu Mobile App Prototype" width="280" style="border-radius: 24px; box-shadow: 0 14px 40px rgba(0,0,0,0.22);" />
+
+  <br/>
+  <sub>📱 Live Client Prototype &mdash; Welcome & Dual-Role Selection Portal</sub>
+
+  <br/><br/>
+
   <p align="center">
     <strong>MedSetu (मेडसेतु)</strong> is a dual-agent healthcare platform engineered to make affordable life-saving medicines accessible to every citizen under India's <i>Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)</i>. It couples <b>rapid, zero-friction inventory logging</b> for local chemists (via distributor bill OCR, wholesale PDFs, voice dictation, and barcode scans) with a <b>visual prescription AI decoder</b>, <b>bio-equivalent generic substitution engine</b>, and <b>same-day shelf freshness verification</b> for patients.
   </p>
